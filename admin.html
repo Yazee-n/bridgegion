@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BRIDGEON ADMIN PANEL</title>
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+
+<body>
+
+
+<div class="login-box" id="loginBox">
+
+
+<h2>
+BRIDGEON ADMIN
+</h2>
+
+
+<input
+type="password"
+id="password"
+placeholder="ENTER PASSWORD">
+
+
+<button onclick="login()">
+LOGIN
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="dashboard" id="dashboard">
+
+
+
+<header>
+
+<h1>
+BRIDGEON LEADS DASHBOARD
+</h1>
+
+</header>
+
+
+
+
+
+
+
+
+<section class="cards">
+
+
+<div class="card">
+
+<h3>
+TOTAL LEADS
+</h3>
+
+<p id="totalLeads">
+0
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+NEW LEADS
+</h3>
+
+<p id="newLeads">
+0
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+CONVERTED
+</h3>
+
+<p id="convertedLeads">
+0
+</p>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="controls">
+
+
+<input
+type="text"
+id="search"
+placeholder="SEARCH LEADS...">
+
+
+
+
+
+<select id="statusFilter">
+
+
+<option value="ALL">
+ALL STATUS
+</option>
+
+
+<option value="NEW">
+NEW
+</option>
+
+
+<option value="VERIFIED">
+VERIFIED
+</option>
+
+
+<option value="SENT TO CLIENT">
+SENT TO CLIENT
+</option>
+
+
+<option value="CONVERTED">
+CONVERTED
+</option>
+
+
+<option value="REJECTED">
+REJECTED
+</option>
+
+
+
+</select>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<div class="table-container">
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+
+<th>LEAD ID</th>
+
+<th>DATE</th>
+
+<th>NAME</th>
+
+<th>PHONE</th>
+
+<th>DISTRICT</th>
+
+<th>CATEGORY</th>
+
+<th>SUBCATEGORY</th>
+
+<th>BUDGET</th>
+
+<th>CONTACT TIME</th>
+
+<th>REQUIREMENT</th>
+
+<th>STATUS</th>
+
+<th>ASSIGNED COMPANY</th>
+
+<th>FOLLOW UP DATE</th>
+
+<th>NOTES</th>
+
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+
+<tbody id="leadTable">
+
+
+</tbody>
+
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+<script src="admin.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bridgeon | Find Trusted Service Providers Across Kerala</title>
+
+    <meta name="description"
+        content="Bridgeon connects people across Kerala with trusted service providers for Interior, Wedding and Real Estate services.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="container nav">
+
+            <div class="logo">
+                Bridgeon
+            </div>
+
+            <nav>
+
+                <ul>
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#categories">Categories</a></li>
+
+                    <li><a href="#how">How It Works</a></li>
+
+                    <li><a href="#faq">FAQ</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+            <a href="#lead-form" class="nav-btn">
+                Get Started
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="container hero-content">
+
+            <h1>
+                Find Trusted Service Providers Across Kerala
+            </h1>
+
+            <p>
+
+                Tell us what you need. We connect your enquiry with
+                relevant businesses based on your requirement.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#lead-form" class="primary-btn">
+                    Submit Requirement
+                </a>
+
+                <a href="#how" class="secondary-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section id="categories" class="categories">
+
+        <div class="container">
+
+            <h2>
+                Popular Categories
+            </h2>
+
+            <p class="section-text">
+
+                Choose the category that matches your requirement.
+
+            </p>
+
+           <div class="card-grid">
+
+
+    <div class="card" onclick="selectCategory('Interior Design')">
+
+        <div class="icon">
+            🏠
+        </div>
+
+        <h3>
+            Interior Design
+        </h3>
+
+        <p>
+            Home interiors, kitchen,
+            office, modular kitchen,
+            renovation and more.
+        </p>
+
+    </div>
+                 <div class="card" onclick="selectCategory('Wedding Services')">
+
+        <div class="icon">
+            💍
+        </div>
+
+        <h3>
+            Wedding Services
+        </h3>
+
+        <p>
+            Photography,
+            videography,
+            catering,
+            decoration,
+            makeup and more.
+        </p>
+
+    </div>
+
+                 <div class="card" onclick="selectCategory('Real Estate')">
+
+        <div class="icon">
+            🏡
+        </div>
+
+        <h3>
+            Real Estate
+        </h3>
+
+        <p>
+            Buy,
+            Sell,
+            Rent,
+            Property valuation,
+            Home loans.
+        </p>
+
+    </div>
+
+
+</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <!-- ================= HOW IT WORKS ================= -->
+
+    <section id="how" class="how">
+
+        <div class="container">
+
+            <h2>
+
+                How Bridgeon Works
+
+            </h2>
+
+            <div class="steps">
+
+                <div class="step">
+
+                    <span>1</span>
+
+                    <h3>
+
+                        Submit Your Requirement
+
+                    </h3>
+
+                    <p>
+
+                        Fill the enquiry form with
+                        your details.
+
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <span>2</span>
+
+                    <h3>
+
+                        We Review
+
+                    </h3>
+
+                    <p>
+
+                        Your enquiry is checked
+                        before sharing with businesses.
+
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <span>3</span>
+
+                    <h3>
+
+                        Businesses Contact You
+
+                    </h3>
+
+                    <p>
+
+                        Relevant service providers
+                        may contact you.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= WHY US ================= -->
+
+    <section class="why">
+
+        <div class="container">
+
+            <h2>
+
+                Why Choose Bridgeon?
+
+            </h2>
+
+            <div class="features">
+
+                <div class="feature">
+
+                    ✔ Verified Lead Review
+
+                </div>
+
+                <div class="feature">
+
+                    ✔ Kerala Focused Platform
+
+                </div>
+
+                <div class="feature">
+
+                    ✔ Easy Requirement Submission
+
+                </div>
+
+                <div class="feature">
+
+                    ✔ Privacy First
+
+                </div>
+
+                <div class="feature">
+
+                    ✔ Mobile Friendly
+
+                </div>
+
+                <div class="feature">
+
+                    ✔ Completely Free For Users
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+<!-- ================= LEAD FORM ================= -->
+
+<section id="lead-form" class="lead-form">
+
+    <div class="container">
+
+        <h2>
+            Submit Your Requirement
+        </h2>
+
+        <p>
+            Tell us what you need. We will connect you with relevant service providers.
+        </p>
+
+
+        <form id="bridgeonForm">
+
+
+            <input 
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required>
+
+
+            <input 
+                type="tel"
+                id="phone"
+                placeholder="Mobile Number"
+                required>
+
+
+            <select id="district" required>
+
+                <option value="">
+                    Select District
+                </option>
+
+                <option>Thiruvananthapuram</option>
+                <option>Kollam</option>
+                <option>Pathanamthitta</option>
+                <option>Alappuzha</option>
+                <option>Kottayam</option>
+                <option>Idukki</option>
+                <option>Ernakulam</option>
+                <option>Thrissur</option>
+                <option>Palakkad</option>
+                <option>Malappuram</option>
+                <option>Kozhikode</option>
+                <option>Wayanad</option>
+                <option>Kannur</option>
+                <option>Kasaragod</option>
+
+            </select>
+
+
+
+            <select id="category" required>
+
+                <option value="">
+                    Select Category
+                </option>
+
+                <option value="Interior Design">
+                    Interior Design
+                </option>
+
+                <option value="Wedding Services">
+                    Wedding Services
+                </option>
+
+                <option value="Real Estate">
+                    Real Estate
+                </option>
+                <option value="Education">
+                    Education
+                </option>
+
+            </select>
+
+
+
+            <select id="subcategory" required>
+
+                <option value="">
+                    Select Subcategory
+                </option>
+
+            </select>
+
+
+
+
+            <select id="budget" required>
+
+                <option value="">
+                    Select Budget
+                </option>
+
+                <option>
+                    Below ₹50,000
+                </option>
+
+                <option>
+                    ₹50,000 - ₹2 Lakhs
+                </option>
+
+                <option>
+                    ₹2 Lakhs - ₹5 Lakhs
+                </option>
+
+                <option>
+                    Above ₹5 Lakhs
+                </option>
+
+            </select>
+
+
+
+
+            <select id="contactTime" required>
+
+                <option value="">
+                    Preferred Contact Time
+                </option>
+
+                <option>
+                    Morning
+                </option>
+
+                <option>
+                    Afternoon
+                </option>
+
+                <option>
+                    Evening
+                </option>
+
+            </select>
+
+
+
+
+            <textarea
+
+                id="requirement"
+
+                rows="5"
+
+                placeholder="Describe your requirement">
+
+            </textarea>
+
+
+
+
+
+            <label class="consent">
+
+                <input 
+                type="checkbox"
+                id="consent"
+                required>
+
+
+                I agree that my information may be shared
+                with relevant service providers.
+
+            </label>
+
+
+
+
+            <button type="submit">
+
+                Submit Requirement
+
+            </button>
+
+
+        </form>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+    <!-- ================= FAQ ================= -->
+
+    <section id="faq" class="faq">
+
+        <div class="container">
+
+            <h2>
+
+                Frequently Asked Questions
+
+            </h2>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Is Bridgeon free?
+
+                </h3>
+
+                <p>
+
+                    Yes.
+                    Submitting a requirement is free.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Who receives my details?
+
+                </h3>
+
+                <p>
+
+                    Only relevant service providers
+                    for your selected category.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Can I submit multiple requests?
+
+                </h3>
+
+                <p>
+
+                    Yes.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact">
+
+        <div class="container">
+
+            <h2>
+
+                Contact
+
+            </h2>
+
+            <p>
+
+                
+                support@bridgeon.in
+
+            </p>
+
+            <p>
+
+                Thodupuzha,Kerala
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+
+                © 2026 Bridgeon.
+
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
